@@ -71,7 +71,7 @@ Opdracht 7 is extra materiaal. Ben je met 1 t/m 6 klaar en heb je tijd over, ga 
 
 ```bash
 # Windows
-python -m venv .venv
+ .\.venv\Scripts\python.exe -m pytest src/opdracht-01
 
 # macOS / Linux
 python3 -m venv .venv
